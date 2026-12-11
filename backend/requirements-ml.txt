@@ -1,0 +1,2 @@
+# Optional: real semantic embeddings (EMBEDDING_BACKEND=st). Large download.
+sentence-transformers>=3.0

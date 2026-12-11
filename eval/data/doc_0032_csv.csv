@@ -1,0 +1,11 @@
+Invoice Number,Invoice Date,Supplier,Customer,Currency,Description,Qty,Unit Price,Line Total,Subtotal,Tax,Total
+INV-2024-0029,2024-04-26,Kestrel Engineering,Cyberdyne Systems,GBP,LED Panel A21,5.0,38.64,193.2,2484.07,124.2,2608.27
+INV-2024-0029,2024-04-26,Kestrel Engineering,Cyberdyne Systems,GBP,Consulting Hour D21,9.0,145.29,1307.61,,,
+INV-2024-0029,2024-04-26,Kestrel Engineering,Cyberdyne Systems,GBP,Printer Paper B73,2.0,59.63,119.26,,,
+INV-2024-0029,2024-04-26,Kestrel Engineering,Cyberdyne Systems,GBP,Consulting Hour E12,5.0,154.7,773.5,,,
+INV-2024-0029,2024-04-26,Kestrel Engineering,Cyberdyne Systems,GBP,Toner Cartridge D88,5.0,18.1,90.5,,,
+INV-2024-0030,2024-05-24,Delta Office Mart,,GBP,Safety Gloves A39,4.0,68.84,275.36,329.86,0.0,329.86
+INV-2024-0030,2024-05-24,Delta Office Mart,,GBP,LED Panel A9,1.0,54.5,54.5,,,
+INV-2024-0031,2024-04-27,Greenfield Foods Ltd,,EUR,Maintenance Plan D7,9.0,180.13,1621.17,4335.68,650.35,4986.03
+INV-2024-0031,2024-04-27,Greenfield Foods Ltd,,EUR,Widget A E56,9.0,146.19,1315.71,,,
+INV-2024-0031,2024-04-27,Greenfield Foods Ltd,,EUR,Safety Gloves D32,8.0,174.85,1398.8,,,

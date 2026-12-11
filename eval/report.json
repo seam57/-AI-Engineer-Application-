@@ -1,0 +1,593 @@
+{
+ "environment": {
+  "extractor": "rule-based heuristic",
+  "llm_model": null,
+  "documents": 64,
+  "invoices_labeled": 74
+ },
+ "document_success_rate": 1.0,
+ "document_failure_rate_on_valid_files": 0.0,
+ "corrupt_files_handled_gracefully": "4/4",
+ "invoice_detection_recall": 0.8378,
+ "field_accuracy_overall": 0.826,
+ "field_accuracy_by_field": {
+  "invoice_number": 0.8378,
+  "invoice_date": 0.8378,
+  "supplier_name": 0.8378,
+  "customer_name": 0.8108,
+  "subtotal": 0.8243,
+  "tax": 0.8378,
+  "total": 0.8378,
+  "currency": 0.7838
+ },
+ "line_items_exact_match_rate": 0.7432,
+ "hallucination_rate_on_absent_fields": 0.0,
+ "validation_flags": {
+  "expected_found": 15,
+  "expected_missed": 0,
+  "mismatch_flags_on_docs_without_printed_error": 16
+ },
+ "processing_time_seconds": {
+  "mean": 1.225,
+  "median": 0.222,
+  "p95": 1.34,
+  "max": 43.696
+ },
+ "by_format": {
+  "png": {
+   "n": 6,
+   "as_expected": 6,
+   "mean_seconds": 8.207
+  },
+  "pdf_digital": {
+   "n": 24,
+   "as_expected": 24,
+   "mean_seconds": 0.348
+  },
+  "xlsx": {
+   "n": 7,
+   "as_expected": 7,
+   "mean_seconds": 0.538
+  },
+  "csv": {
+   "n": 4,
+   "as_expected": 4,
+   "mean_seconds": 0.174
+  },
+  "pdf_scanned": {
+   "n": 10,
+   "as_expected": 10,
+   "mean_seconds": 0.906
+  },
+  "jpg": {
+   "n": 6,
+   "as_expected": 6,
+   "mean_seconds": 0.698
+  },
+  "tiff": {
+   "n": 3,
+   "as_expected": 3,
+   "mean_seconds": 0.601
+  },
+  "corrupt": {
+   "n": 4,
+   "as_expected": 4,
+   "mean_seconds": 0.325
+  }
+ },
+ "needs_review_documents": 32,
+ "documents": [
+  {
+   "file": "doc_0002_png.png",
+   "format": "png",
+   "status": "needs_review",
+   "seconds": 43.696,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0005_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "needs_review",
+   "seconds": 4.734,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0006_xlsx.xlsx",
+   "format": "xlsx",
+   "status": "needs_review",
+   "seconds": 1.747,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0007_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "done",
+   "seconds": 0.255,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0008_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "done",
+   "seconds": 0.229,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0009_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "done",
+   "seconds": 0.193,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0012_xlsx.xlsx",
+   "format": "xlsx",
+   "status": "needs_review",
+   "seconds": 0.215,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0013_csv.csv",
+   "format": "csv",
+   "status": "done",
+   "seconds": 0.244,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0014_pdf_scanned.pdf",
+   "format": "pdf_scanned",
+   "status": "needs_review",
+   "seconds": 0.909,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0015_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "done",
+   "seconds": 0.151,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0016_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "needs_review",
+   "seconds": 0.129,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0017_png.png",
+   "format": "png",
+   "status": "needs_review",
+   "seconds": 0.723,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0018_pdf_scanned.pdf",
+   "format": "pdf_scanned",
+   "status": "needs_review",
+   "seconds": 0.891,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0019_jpg.jpg",
+   "format": "jpg",
+   "status": "done",
+   "seconds": 0.634,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0020_pdf_scanned.pdf",
+   "format": "pdf_scanned",
+   "status": "needs_review",
+   "seconds": 0.963,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0021_xlsx.xlsx",
+   "format": "xlsx",
+   "status": "done",
+   "seconds": 0.198,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0022_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "done",
+   "seconds": 0.148,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0023_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "done",
+   "seconds": 0.165,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0026_xlsx.xlsx",
+   "format": "xlsx",
+   "status": "needs_review",
+   "seconds": 1.075,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0027_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "done",
+   "seconds": 0.201,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0028_pdf_scanned.pdf",
+   "format": "pdf_scanned",
+   "status": "needs_review",
+   "seconds": 0.95,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0029_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "done",
+   "seconds": 0.158,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0032_csv.csv",
+   "format": "csv",
+   "status": "done",
+   "seconds": 0.166,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0033_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "done",
+   "seconds": 0.18,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0034_jpg.jpg",
+   "format": "jpg",
+   "status": "needs_review",
+   "seconds": 0.719,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0035_pdf_scanned.pdf",
+   "format": "pdf_scanned",
+   "status": "done",
+   "seconds": 0.951,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0036_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "done",
+   "seconds": 0.129,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0037_jpg.jpg",
+   "format": "jpg",
+   "status": "needs_review",
+   "seconds": 0.88,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0038_pdf_scanned.pdf",
+   "format": "pdf_scanned",
+   "status": "done",
+   "seconds": 1.11,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0039_xlsx.xlsx",
+   "format": "xlsx",
+   "status": "needs_review",
+   "seconds": 0.182,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0040_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "done",
+   "seconds": 0.118,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0041_pdf_scanned.pdf",
+   "format": "pdf_scanned",
+   "status": "needs_review",
+   "seconds": 0.839,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0042_png.png",
+   "format": "png",
+   "status": "needs_review",
+   "seconds": 0.563,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0043_pdf_scanned.pdf",
+   "format": "pdf_scanned",
+   "status": "needs_review",
+   "seconds": 0.851,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0044_tiff.tiff",
+   "format": "tiff",
+   "status": "needs_review",
+   "seconds": 0.562,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0047_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "done",
+   "seconds": 0.164,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0048_png.png",
+   "format": "png",
+   "status": "needs_review",
+   "seconds": 1.34,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0049_jpg.jpg",
+   "format": "jpg",
+   "status": "needs_review",
+   "seconds": 0.692,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0050_pdf_scanned.pdf",
+   "format": "pdf_scanned",
+   "status": "needs_review",
+   "seconds": 0.794,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0051_xlsx.xlsx",
+   "format": "xlsx",
+   "status": "done",
+   "seconds": 0.173,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0052_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "needs_review",
+   "seconds": 0.152,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0053_tiff.tiff",
+   "format": "tiff",
+   "status": "needs_review",
+   "seconds": 0.651,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0054_csv.csv",
+   "format": "csv",
+   "status": "done",
+   "seconds": 0.136,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0055_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "done",
+   "seconds": 0.127,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0056_pdf_scanned.pdf",
+   "format": "pdf_scanned",
+   "status": "needs_review",
+   "seconds": 0.804,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0057_png.png",
+   "format": "png",
+   "status": "needs_review",
+   "seconds": 0.609,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0058_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "needs_review",
+   "seconds": 0.127,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0059_png.png",
+   "format": "png",
+   "status": "needs_review",
+   "seconds": 2.31,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0062_xlsx.xlsx",
+   "format": "xlsx",
+   "status": "needs_review",
+   "seconds": 0.175,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0063_jpg.jpg",
+   "format": "jpg",
+   "status": "needs_review",
+   "seconds": 0.615,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0064_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "done",
+   "seconds": 0.132,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0067_csv.csv",
+   "format": "csv",
+   "status": "needs_review",
+   "seconds": 0.15,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0068_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "done",
+   "seconds": 0.14,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0069_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "done",
+   "seconds": 0.143,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0070_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "done",
+   "seconds": 0.131,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0071_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "needs_review",
+   "seconds": 0.15,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0072_tiff.tiff",
+   "format": "tiff",
+   "status": "needs_review",
+   "seconds": 0.591,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0073_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "done",
+   "seconds": 0.153,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0074_pdf_digital.pdf",
+   "format": "pdf_digital",
+   "status": "done",
+   "seconds": 0.143,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "doc_0075_jpg.jpg",
+   "format": "jpg",
+   "status": "done",
+   "seconds": 0.647,
+   "error": null,
+   "outcome_as_expected": true
+  },
+  {
+   "file": "corrupt_garbage.pdf",
+   "format": "corrupt",
+   "status": "failed",
+   "seconds": 0.064,
+   "error": "PDF cannot be opened (corrupted or not a PDF): Failed to open file 'R:\\\\docintel\\\\eval\\\\data\\\\corrupt_garbage.pdf' as type pdf.",
+   "outcome_as_expected": true
+  },
+  {
+   "file": "corrupt_truncated.pdf",
+   "format": "corrupt",
+   "status": "failed",
+   "seconds": 0.061,
+   "error": "PDF cannot be opened (corrupted or not a PDF): Failed to open file 'R:\\\\docintel\\\\eval\\\\data\\\\corrupt_truncated.pdf' as type pdf.",
+   "outcome_as_expected": true
+  },
+  {
+   "file": "corrupt_image.png",
+   "format": "corrupt",
+   "status": "failed",
+   "seconds": 1.128,
+   "error": "Image cannot be read (corrupted or unsupported): cannot identify image file 'R:\\\\docintel\\\\eval\\\\data\\\\corrupt_image.png'",
+   "outcome_as_expected": true
+  },
+  {
+   "file": "empty.csv",
+   "format": "corrupt",
+   "status": "failed",
+   "seconds": 0.045,
+   "error": "Spreadsheet cannot be parsed (corrupted or unsupported): Could not determine delimiter",
+   "outcome_as_expected": true
+  }
+ ]
+}

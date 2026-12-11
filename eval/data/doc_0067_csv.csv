@@ -1,0 +1,8 @@
+Invoice Number,Invoice Date,Supplier,Customer,Currency,Description,Qty,Unit Price,Line Total,Subtotal,Tax,Total
+INV-2024-0064,2024-05-03,Kestrel Engineering,Wonka Confectionery,EUR,Printer Paper E44,8.0,230.04,1840.32,1840.32,0.0,1840.32
+INV-2024-0065,2024-08-26,Greenfield Foods Ltd,Wonka Confectionery,GBP,Shipping Crate F88,1.0,166.94,166.94,1776.14,177.61,1953.75
+INV-2024-0065,2024-08-26,Greenfield Foods Ltd,Wonka Confectionery,GBP,Widget A F60,8.0,201.15,1609.2,,,
+INV-2024-0066,2024-01-06,Northwind Traders,Wonka Confectionery,EUR,Shipping Crate G95,2.0,215.5,431.0,2331.5,116.58,2453.08
+INV-2024-0066,2024-01-06,Northwind Traders,Wonka Confectionery,EUR,Toner Cartridge G18,1.0,237.61,237.61,,,
+INV-2024-0066,2024-01-06,Northwind Traders,Wonka Confectionery,EUR,Widget B D89,8.0,177.33,1418.64,,,
+INV-2024-0066,2024-01-06,Northwind Traders,Wonka Confectionery,EUR,Widget B A74,5.0,48.85,244.25,,,

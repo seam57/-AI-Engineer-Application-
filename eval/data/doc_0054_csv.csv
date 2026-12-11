@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Supplier,Customer,Currency,Description,Qty,Unit Price,Line Total,Subtotal,Tax,Total
+INV-2024-0053,2024-06-28,Acme Supplies Ltd,Umbrella Trading,GBP,LED Panel D31,9.0,42.85,385.65,1651.35,0.0,1651.35
+INV-2024-0053,2024-06-28,Acme Supplies Ltd,Umbrella Trading,GBP,Shipping Crate D68,6.0,147.24,883.44,,,
+INV-2024-0053,2024-06-28,Acme Supplies Ltd,Umbrella Trading,GBP,Consulting Hour B51,2.0,191.13,382.26,,,

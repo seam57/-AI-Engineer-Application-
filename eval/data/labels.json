@@ -1,0 +1,2742 @@
+[
+ {
+  "file": "doc_0002_png.png",
+  "format": "png",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0001",
+    "invoice_date": "2024-03-15",
+    "supplier_name": "Greenfield Foods Ltd",
+    "customer_name": "Stark Industries",
+    "subtotal": 2426.02,
+    "tax": 121.3,
+    "total": 2547.32,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Widget B A85",
+      "quantity": 6.0,
+      "unit_price": 145.18,
+      "line_total": 871.08
+     },
+     {
+      "description": "Widget B G30",
+      "quantity": 4.0,
+      "unit_price": 193.72,
+      "line_total": 774.88
+     },
+     {
+      "description": "Safety Gloves F47",
+      "quantity": 2.0,
+      "unit_price": 96.27,
+      "line_total": 192.54
+     },
+     {
+      "description": "Toner Cartridge F35",
+      "quantity": 3.0,
+      "unit_price": 93.8,
+      "line_total": 281.4
+     },
+     {
+      "description": "Printer Paper E94",
+      "quantity": 2.0,
+      "unit_price": 153.06,
+      "line_total": 306.12
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0005_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0002",
+    "invoice_date": "2024-10-27",
+    "supplier_name": "Acme Supplies Ltd",
+    "customer_name": "Cyberdyne Systems",
+    "subtotal": 1110.76,
+    "tax": 0.0,
+    "total": 1110.76,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Consulting Hour C65",
+      "quantity": 6.0,
+      "unit_price": 25.34,
+      "line_total": 152.04
+     },
+     {
+      "description": "Widget A F36",
+      "quantity": 1.0,
+      "unit_price": 152.48,
+      "line_total": 152.48
+     },
+     {
+      "description": "USB Cable C81",
+      "quantity": 8.0,
+      "unit_price": 100.78,
+      "line_total": 806.24
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0003",
+    "invoice_date": "2024-06-27",
+    "supplier_name": "Pioneer Printing Co",
+    "customer_name": "Umbrella Trading",
+    "subtotal": 2643.19,
+    "tax": 0.0,
+    "total": 2643.19,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Widget A C4",
+      "quantity": 9.0,
+      "unit_price": 202.24,
+      "line_total": 1820.16
+     },
+     {
+      "description": "Printer Paper G17",
+      "quantity": 3.0,
+      "unit_price": 177.0,
+      "line_total": 531.0
+     },
+     {
+      "description": "Widget B A57",
+      "quantity": 2.0,
+      "unit_price": 106.05,
+      "line_total": 212.1
+     },
+     {
+      "description": "LED Panel C25",
+      "quantity": 1.0,
+      "unit_price": 79.93,
+      "line_total": 79.93
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0004",
+    "invoice_date": "2024-12-09",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Umbrella Trading",
+    "subtotal": 736.82,
+    "tax": 36.84,
+    "total": 766.66,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Widget A A25",
+      "quantity": 7.0,
+      "unit_price": 105.26,
+      "line_total": 736.82
+     }
+    ]
+   }
+  ],
+  "expected_flags": [
+   "TOTAL_MISMATCH"
+  ]
+ },
+ {
+  "file": "doc_0006_xlsx.xlsx",
+  "format": "xlsx",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0005",
+    "invoice_date": "2024-10-27",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Cyberdyne Systems",
+    "subtotal": 349.45,
+    "tax": 52.42,
+    "total": 406.87,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Consulting Hour A44",
+      "quantity": 5.0,
+      "unit_price": 69.89,
+      "line_total": 349.45
+     }
+    ]
+   }
+  ],
+  "expected_flags": [
+   "TOTAL_MISMATCH"
+  ]
+ },
+ {
+  "file": "doc_0007_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0006",
+    "invoice_date": "2024-05-09",
+    "supplier_name": "Kestrel Engineering",
+    "customer_name": "Stark Industries",
+    "subtotal": 3506.12,
+    "tax": 175.31,
+    "total": 3681.43,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Widget A B82",
+      "quantity": 1.0,
+      "unit_price": 192.15,
+      "line_total": 192.15
+     },
+     {
+      "description": "Toner Cartridge C88",
+      "quantity": 6.0,
+      "unit_price": 116.17,
+      "line_total": 697.02
+     },
+     {
+      "description": "Printer Paper C7",
+      "quantity": 4.0,
+      "unit_price": 187.36,
+      "line_total": 749.44
+     },
+     {
+      "description": "Printer Paper C18",
+      "quantity": 7.0,
+      "unit_price": 177.07,
+      "line_total": 1239.49
+     },
+     {
+      "description": "Toner Cartridge C26",
+      "quantity": 6.0,
+      "unit_price": 104.67,
+      "line_total": 628.02
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0008_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0007",
+    "invoice_date": "2024-09-22",
+    "supplier_name": "Blue Harbor Logistics",
+    "customer_name": "Cyberdyne Systems",
+    "subtotal": 4075.67,
+    "tax": 0.0,
+    "total": 4075.67,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Printer Paper A75",
+      "quantity": 8.0,
+      "unit_price": 207.72,
+      "line_total": 1661.76
+     },
+     {
+      "description": "Maintenance Plan B90",
+      "quantity": 7.0,
+      "unit_price": 40.61,
+      "line_total": 284.27
+     },
+     {
+      "description": "USB Cable B44",
+      "quantity": 7.0,
+      "unit_price": 88.04,
+      "line_total": 616.28
+     },
+     {
+      "description": "USB Cable A66",
+      "quantity": 9.0,
+      "unit_price": 138.8,
+      "line_total": 1249.2
+     },
+     {
+      "description": "Safety Gloves C5",
+      "quantity": 4.0,
+      "unit_price": 66.04,
+      "line_total": 264.16
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0009_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0008",
+    "invoice_date": "2024-07-16",
+    "supplier_name": "Pioneer Printing Co",
+    "customer_name": "Hooli Inc",
+    "subtotal": 1055.52,
+    "tax": 52.78,
+    "total": 1108.3,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Consulting Hour G2",
+      "quantity": 6.0,
+      "unit_price": 175.92,
+      "line_total": 1055.52
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0012_xlsx.xlsx",
+  "format": "xlsx",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0009",
+    "invoice_date": "2024-04-09",
+    "supplier_name": "Pioneer Printing Co",
+    "customer_name": "Hooli Inc",
+    "subtotal": 2294.48,
+    "tax": 344.17,
+    "total": 2638.65,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Widget A D79",
+      "quantity": 8.0,
+      "unit_price": 137.6,
+      "line_total": 1100.8
+     },
+     {
+      "description": "Shipping Crate F52",
+      "quantity": 8.0,
+      "unit_price": 149.21,
+      "line_total": 1193.68
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0010",
+    "invoice_date": "2024-10-23",
+    "supplier_name": "Delta Office Mart",
+    "customer_name": "Umbrella Trading",
+    "subtotal": 1302.31,
+    "tax": 130.23,
+    "total": 1432.54,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Shipping Crate G35",
+      "quantity": 9.0,
+      "unit_price": 28.75,
+      "line_total": 258.75
+     },
+     {
+      "description": "Printer Paper E22",
+      "quantity": 7.0,
+      "unit_price": 149.08,
+      "line_total": 1043.56
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0011",
+    "invoice_date": "2024-07-06",
+    "supplier_name": "Kestrel Engineering",
+    "customer_name": "Globex Corporation",
+    "subtotal": 157.4,
+    "tax": 23.61,
+    "total": 186.01,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Printer Paper G45",
+      "quantity": 2.0,
+      "unit_price": 78.7,
+      "line_total": 157.4
+     }
+    ]
+   }
+  ],
+  "expected_flags": [
+   "TOTAL_MISMATCH"
+  ]
+ },
+ {
+  "file": "doc_0013_csv.csv",
+  "format": "csv",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0012",
+    "invoice_date": "2024-06-04",
+    "supplier_name": "Kestrel Engineering",
+    "customer_name": "Wonka Confectionery",
+    "subtotal": 2346.61,
+    "tax": 117.33,
+    "total": 2463.94,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Toner Cartridge B88",
+      "quantity": 4.0,
+      "unit_price": 110.26,
+      "line_total": 441.04
+     },
+     {
+      "description": "Consulting Hour A62",
+      "quantity": 9.0,
+      "unit_price": 211.73,
+      "line_total": 1905.57
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0014_pdf_scanned.pdf",
+  "format": "pdf_scanned",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0013",
+    "invoice_date": "2024-04-20",
+    "supplier_name": "Blue Harbor Logistics",
+    "customer_name": "Wayne Enterprises",
+    "subtotal": 3438.53,
+    "tax": 0.0,
+    "total": 3438.53,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Widget B D17",
+      "quantity": 4.0,
+      "unit_price": 191.24,
+      "line_total": 764.96
+     },
+     {
+      "description": "Printer Paper D99",
+      "quantity": 6.0,
+      "unit_price": 191.23,
+      "line_total": 1147.38
+     },
+     {
+      "description": "Shipping Crate E51",
+      "quantity": 6.0,
+      "unit_price": 224.71,
+      "line_total": 1348.26
+     },
+     {
+      "description": "Safety Gloves F95",
+      "quantity": 9.0,
+      "unit_price": 19.77,
+      "line_total": 177.93
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0015_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0014",
+    "invoice_date": "2024-11-01",
+    "supplier_name": "Greenfield Foods Ltd",
+    "customer_name": "Hooli Inc",
+    "subtotal": 57.82,
+    "tax": 5.78,
+    "total": 63.6,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Widget B G66",
+      "quantity": 2.0,
+      "unit_price": 28.91,
+      "line_total": 57.82
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0016_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0015",
+    "invoice_date": "2024-05-12",
+    "supplier_name": "Kestrel Engineering",
+    "customer_name": "Wayne Enterprises",
+    "subtotal": 574.16,
+    "tax": 86.12,
+    "total": 672.78,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Maintenance Plan D14",
+      "quantity": 5.0,
+      "unit_price": 90.16,
+      "line_total": 450.8
+     },
+     {
+      "description": "Toner Cartridge D78",
+      "quantity": 6.0,
+      "unit_price": 20.56,
+      "line_total": 123.36
+     }
+    ]
+   }
+  ],
+  "expected_flags": [
+   "TOTAL_MISMATCH"
+  ]
+ },
+ {
+  "file": "doc_0017_png.png",
+  "format": "png",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0016",
+    "invoice_date": "2024-06-22",
+    "supplier_name": "Greenfield Foods Ltd",
+    "customer_name": "Globex Corporation",
+    "subtotal": 6266.66,
+    "tax": 313.33,
+    "total": 6572.99,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Widget B F31",
+      "quantity": 8.0,
+      "unit_price": 178.73,
+      "line_total": 1429.84
+     },
+     {
+      "description": "Shipping Crate D80",
+      "quantity": 6.0,
+      "unit_price": 88.58,
+      "line_total": 531.48
+     },
+     {
+      "description": "Toner Cartridge F27",
+      "quantity": 7.0,
+      "unit_price": 243.4,
+      "line_total": 1703.8
+     },
+     {
+      "description": "Maintenance Plan C91",
+      "quantity": 9.0,
+      "unit_price": 178.59,
+      "line_total": 1607.31
+     },
+     {
+      "description": "USB Cable A60",
+      "quantity": 9.0,
+      "unit_price": 110.47,
+      "line_total": 994.23
+     }
+    ]
+   }
+  ],
+  "expected_flags": [
+   "TOTAL_MISMATCH"
+  ]
+ },
+ {
+  "file": "doc_0018_pdf_scanned.pdf",
+  "format": "pdf_scanned",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0017",
+    "invoice_date": "2024-09-17",
+    "supplier_name": "Kestrel Engineering",
+    "customer_name": "Wonka Confectionery",
+    "subtotal": 1576.92,
+    "tax": 236.54,
+    "total": 1813.46,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Maintenance Plan D6",
+      "quantity": 3.0,
+      "unit_price": 78.76,
+      "line_total": 236.28
+     },
+     {
+      "description": "Widget A D72",
+      "quantity": 8.0,
+      "unit_price": 167.58,
+      "line_total": 1340.64
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0019_jpg.jpg",
+  "format": "jpg",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0018",
+    "invoice_date": "2024-03-14",
+    "supplier_name": "Sunrise Electronics",
+    "customer_name": "Wonka Confectionery",
+    "subtotal": 970.64,
+    "tax": 145.6,
+    "total": 1116.24,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Toner Cartridge C63",
+      "quantity": 4.0,
+      "unit_price": 242.66,
+      "line_total": 970.64
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0020_pdf_scanned.pdf",
+  "format": "pdf_scanned",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0019",
+    "invoice_date": "2024-01-21",
+    "supplier_name": "Sunrise Electronics",
+    "customer_name": null,
+    "subtotal": 5017.68,
+    "tax": 250.88,
+    "total": 5268.56,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Consulting Hour D50",
+      "quantity": 8.0,
+      "unit_price": 133.17,
+      "line_total": 1065.36
+     },
+     {
+      "description": "Shipping Crate G29",
+      "quantity": 8.0,
+      "unit_price": 192.56,
+      "line_total": 1540.48
+     },
+     {
+      "description": "USB Cable D59",
+      "quantity": 5.0,
+      "unit_price": 221.44,
+      "line_total": 1107.2
+     },
+     {
+      "description": "Toner Cartridge A99",
+      "quantity": 9.0,
+      "unit_price": 112.88,
+      "line_total": 1015.92
+     },
+     {
+      "description": "Consulting Hour D48",
+      "quantity": 2.0,
+      "unit_price": 144.36,
+      "line_total": 288.72
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0021_xlsx.xlsx",
+  "format": "xlsx",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0020",
+    "invoice_date": "2024-02-05",
+    "supplier_name": "Pioneer Printing Co",
+    "customer_name": null,
+    "subtotal": 2492.72,
+    "tax": 249.27,
+    "total": 2741.99,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "USB Cable C77",
+      "quantity": 1.0,
+      "unit_price": 149.27,
+      "line_total": 149.27
+     },
+     {
+      "description": "Consulting Hour E20",
+      "quantity": 7.0,
+      "unit_price": 123.43,
+      "line_total": 864.01
+     },
+     {
+      "description": "Widget B C96",
+      "quantity": 7.0,
+      "unit_price": 102.3,
+      "line_total": 716.1
+     },
+     {
+      "description": "Safety Gloves D66",
+      "quantity": 7.0,
+      "unit_price": 48.97,
+      "line_total": 342.79
+     },
+     {
+      "description": "USB Cable G73",
+      "quantity": 5.0,
+      "unit_price": 84.11,
+      "line_total": 420.55
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0022_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0021",
+    "invoice_date": "2024-10-28",
+    "supplier_name": "Acme Supplies Ltd",
+    "customer_name": "Hooli Inc",
+    "subtotal": 4912.96,
+    "tax": 0.0,
+    "total": 4912.96,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Consulting Hour B45",
+      "quantity": 9.0,
+      "unit_price": 173.65,
+      "line_total": 1562.85
+     },
+     {
+      "description": "Toner Cartridge A78",
+      "quantity": 7.0,
+      "unit_price": 62.68,
+      "line_total": 438.76
+     },
+     {
+      "description": "Widget A A24",
+      "quantity": 9.0,
+      "unit_price": 177.3,
+      "line_total": 1595.7
+     },
+     {
+      "description": "Consulting Hour A12",
+      "quantity": 7.0,
+      "unit_price": 187.95,
+      "line_total": 1315.65
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0023_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0022",
+    "invoice_date": "2024-01-01",
+    "supplier_name": "Delta Office Mart",
+    "customer_name": "Wonka Confectionery",
+    "subtotal": 2566.45,
+    "tax": 0.0,
+    "total": 2566.45,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Consulting Hour G46",
+      "quantity": 4.0,
+      "unit_price": 202.47,
+      "line_total": 809.88
+     },
+     {
+      "description": "Printer Paper A37",
+      "quantity": 4.0,
+      "unit_price": 132.39,
+      "line_total": 529.56
+     },
+     {
+      "description": "Widget A A93",
+      "quantity": 8.0,
+      "unit_price": 113.63,
+      "line_total": 909.04
+     },
+     {
+      "description": "Shipping Crate B75",
+      "quantity": 9.0,
+      "unit_price": 35.33,
+      "line_total": 317.97
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0026_xlsx.xlsx",
+  "format": "xlsx",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0023",
+    "invoice_date": "2024-03-23",
+    "supplier_name": "Delta Office Mart",
+    "customer_name": null,
+    "subtotal": 1471.69,
+    "tax": 147.17,
+    "total": 1618.86,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Printer Paper D84",
+      "quantity": 3.0,
+      "unit_price": 21.02,
+      "line_total": 63.06
+     },
+     {
+      "description": "Consulting Hour G91",
+      "quantity": 8.0,
+      "unit_price": 107.02,
+      "line_total": 856.16
+     },
+     {
+      "description": "Safety Gloves D6",
+      "quantity": 4.0,
+      "unit_price": 11.69,
+      "line_total": 46.76
+     },
+     {
+      "description": "Maintenance Plan G83",
+      "quantity": 1.0,
+      "unit_price": 233.35,
+      "line_total": 233.35
+     },
+     {
+      "description": "Safety Gloves C56",
+      "quantity": 4.0,
+      "unit_price": 68.09,
+      "line_total": 272.36
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0024",
+    "invoice_date": "2024-09-16",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Hooli Inc",
+    "subtotal": 947.71,
+    "tax": 94.77,
+    "total": 1047.48,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Toner Cartridge B31",
+      "quantity": 7.0,
+      "unit_price": 31.64,
+      "line_total": 221.48
+     },
+     {
+      "description": "Safety Gloves D10",
+      "quantity": 7.0,
+      "unit_price": 93.75,
+      "line_total": 656.25
+     },
+     {
+      "description": "Widget A F96",
+      "quantity": 1.0,
+      "unit_price": 69.98,
+      "line_total": 69.98
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0025",
+    "invoice_date": "2024-06-19",
+    "supplier_name": "Acme Supplies Ltd",
+    "customer_name": "Hooli Inc",
+    "subtotal": 1613.55,
+    "tax": 161.36,
+    "total": 1774.91,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "LED Panel D70",
+      "quantity": 4.0,
+      "unit_price": 76.61,
+      "line_total": 306.44
+     },
+     {
+      "description": "Safety Gloves C24",
+      "quantity": 7.0,
+      "unit_price": 186.73,
+      "line_total": 1307.11
+     }
+    ]
+   }
+  ],
+  "expected_flags": [
+   "TOTAL_MISMATCH"
+  ]
+ },
+ {
+  "file": "doc_0027_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0026",
+    "invoice_date": "2024-09-21",
+    "supplier_name": "Acme Supplies Ltd",
+    "customer_name": "Globex Corporation",
+    "subtotal": 561.01,
+    "tax": 28.05,
+    "total": 589.06,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Safety Gloves A84",
+      "quantity": 1.0,
+      "unit_price": 91.57,
+      "line_total": 91.57
+     },
+     {
+      "description": "Safety Gloves C66",
+      "quantity": 5.0,
+      "unit_price": 57.24,
+      "line_total": 286.2
+     },
+     {
+      "description": "Consulting Hour C44",
+      "quantity": 4.0,
+      "unit_price": 45.81,
+      "line_total": 183.24
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0028_pdf_scanned.pdf",
+  "format": "pdf_scanned",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0027",
+    "invoice_date": "2024-12-06",
+    "supplier_name": "Pioneer Printing Co",
+    "customer_name": "Umbrella Trading",
+    "subtotal": 2577.76,
+    "tax": 386.66,
+    "total": 2969.42,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Consulting Hour G89",
+      "quantity": 1.0,
+      "unit_price": 76.57,
+      "line_total": 76.57
+     },
+     {
+      "description": "LED Panel E55",
+      "quantity": 8.0,
+      "unit_price": 23.32,
+      "line_total": 186.56
+     },
+     {
+      "description": "Printer Paper F55",
+      "quantity": 7.0,
+      "unit_price": 130.51,
+      "line_total": 913.57
+     },
+     {
+      "description": "Maintenance Plan C12",
+      "quantity": 6.0,
+      "unit_price": 233.51,
+      "line_total": 1401.06
+     }
+    ]
+   }
+  ],
+  "expected_flags": [
+   "TOTAL_MISMATCH"
+  ]
+ },
+ {
+  "file": "doc_0029_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0028",
+    "invoice_date": "2024-06-09",
+    "supplier_name": "Pioneer Printing Co",
+    "customer_name": "Hooli Inc",
+    "subtotal": 2142.91,
+    "tax": 214.29,
+    "total": 2357.2,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Safety Gloves B7",
+      "quantity": 7.0,
+      "unit_price": 126.14,
+      "line_total": 882.98
+     },
+     {
+      "description": "Shipping Crate B64",
+      "quantity": 7.0,
+      "unit_price": 179.99,
+      "line_total": 1259.93
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0032_csv.csv",
+  "format": "csv",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0029",
+    "invoice_date": "2024-04-26",
+    "supplier_name": "Kestrel Engineering",
+    "customer_name": "Cyberdyne Systems",
+    "subtotal": 2484.07,
+    "tax": 124.2,
+    "total": 2608.27,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "LED Panel A21",
+      "quantity": 5.0,
+      "unit_price": 38.64,
+      "line_total": 193.2
+     },
+     {
+      "description": "Consulting Hour D21",
+      "quantity": 9.0,
+      "unit_price": 145.29,
+      "line_total": 1307.61
+     },
+     {
+      "description": "Printer Paper B73",
+      "quantity": 2.0,
+      "unit_price": 59.63,
+      "line_total": 119.26
+     },
+     {
+      "description": "Consulting Hour E12",
+      "quantity": 5.0,
+      "unit_price": 154.7,
+      "line_total": 773.5
+     },
+     {
+      "description": "Toner Cartridge D88",
+      "quantity": 5.0,
+      "unit_price": 18.1,
+      "line_total": 90.5
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0030",
+    "invoice_date": "2024-05-24",
+    "supplier_name": "Delta Office Mart",
+    "customer_name": null,
+    "subtotal": 329.86,
+    "tax": 0.0,
+    "total": 329.86,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Safety Gloves A39",
+      "quantity": 4.0,
+      "unit_price": 68.84,
+      "line_total": 275.36
+     },
+     {
+      "description": "LED Panel A9",
+      "quantity": 1.0,
+      "unit_price": 54.5,
+      "line_total": 54.5
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0031",
+    "invoice_date": "2024-04-27",
+    "supplier_name": "Greenfield Foods Ltd",
+    "customer_name": null,
+    "subtotal": 4335.68,
+    "tax": 650.35,
+    "total": 4986.03,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Maintenance Plan D7",
+      "quantity": 9.0,
+      "unit_price": 180.13,
+      "line_total": 1621.17
+     },
+     {
+      "description": "Widget A E56",
+      "quantity": 9.0,
+      "unit_price": 146.19,
+      "line_total": 1315.71
+     },
+     {
+      "description": "Safety Gloves D32",
+      "quantity": 8.0,
+      "unit_price": 174.85,
+      "line_total": 1398.8
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0033_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0032",
+    "invoice_date": "2024-03-05",
+    "supplier_name": "Acme Supplies Ltd",
+    "customer_name": "Wonka Confectionery",
+    "subtotal": 453.67,
+    "tax": 22.68,
+    "total": 476.35,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Maintenance Plan B58",
+      "quantity": 7.0,
+      "unit_price": 64.81,
+      "line_total": 453.67
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0034_jpg.jpg",
+  "format": "jpg",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0033",
+    "invoice_date": "2024-02-19",
+    "supplier_name": "Delta Office Mart",
+    "customer_name": "Stark Industries",
+    "subtotal": 883.09,
+    "tax": 0.0,
+    "total": 883.09,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Shipping Crate E46",
+      "quantity": 1.0,
+      "unit_price": 169.84,
+      "line_total": 169.84
+     },
+     {
+      "description": "Widget A A74",
+      "quantity": 3.0,
+      "unit_price": 237.75,
+      "line_total": 713.25
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0035_pdf_scanned.pdf",
+  "format": "pdf_scanned",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0034",
+    "invoice_date": "2024-12-17",
+    "supplier_name": "Sunrise Electronics",
+    "customer_name": "Globex Corporation",
+    "subtotal": 1888.05,
+    "tax": 0.0,
+    "total": 1888.05,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Toner Cartridge B11",
+      "quantity": 3.0,
+      "unit_price": 241.55,
+      "line_total": 724.65
+     },
+     {
+      "description": "Maintenance Plan F40",
+      "quantity": 1.0,
+      "unit_price": 193.57,
+      "line_total": 193.57
+     },
+     {
+      "description": "Printer Paper E23",
+      "quantity": 8.0,
+      "unit_price": 28.27,
+      "line_total": 226.16
+     },
+     {
+      "description": "Shipping Crate D25",
+      "quantity": 3.0,
+      "unit_price": 247.89,
+      "line_total": 743.67
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0036_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0035",
+    "invoice_date": "2024-07-28",
+    "supplier_name": "Delta Office Mart",
+    "customer_name": "Wayne Enterprises",
+    "subtotal": 3727.46,
+    "tax": 186.37,
+    "total": 3913.83,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Consulting Hour E31",
+      "quantity": 6.0,
+      "unit_price": 190.4,
+      "line_total": 1142.4
+     },
+     {
+      "description": "Widget A B10",
+      "quantity": 3.0,
+      "unit_price": 9.07,
+      "line_total": 27.21
+     },
+     {
+      "description": "USB Cable B69",
+      "quantity": 7.0,
+      "unit_price": 70.42,
+      "line_total": 492.94
+     },
+     {
+      "description": "Widget B A38",
+      "quantity": 3.0,
+      "unit_price": 134.33,
+      "line_total": 402.99
+     },
+     {
+      "description": "Shipping Crate F73",
+      "quantity": 8.0,
+      "unit_price": 207.74,
+      "line_total": 1661.92
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0037_jpg.jpg",
+  "format": "jpg",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0036",
+    "invoice_date": "2024-12-25",
+    "supplier_name": "Acme Supplies Ltd",
+    "customer_name": "Hooli Inc",
+    "subtotal": 419.96,
+    "tax": 42.0,
+    "total": 454.96,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Shipping Crate C51",
+      "quantity": 2.0,
+      "unit_price": 209.98,
+      "line_total": 419.96
+     }
+    ]
+   }
+  ],
+  "expected_flags": [
+   "TOTAL_MISMATCH"
+  ]
+ },
+ {
+  "file": "doc_0038_pdf_scanned.pdf",
+  "format": "pdf_scanned",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0037",
+    "invoice_date": "2024-12-09",
+    "supplier_name": "Blue Harbor Logistics",
+    "customer_name": "Stark Industries",
+    "subtotal": 1124.88,
+    "tax": 112.49,
+    "total": 1237.37,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Printer Paper D66",
+      "quantity": 1.0,
+      "unit_price": 130.18,
+      "line_total": 130.18
+     },
+     {
+      "description": "Widget A A23",
+      "quantity": 5.0,
+      "unit_price": 198.94,
+      "line_total": 994.7
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0039_xlsx.xlsx",
+  "format": "xlsx",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0038",
+    "invoice_date": "2024-02-26",
+    "supplier_name": "Delta Office Mart",
+    "customer_name": "Wonka Confectionery",
+    "subtotal": 81.9,
+    "tax": 0.0,
+    "total": 74.9,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "LED Panel A97",
+      "quantity": 3.0,
+      "unit_price": 27.3,
+      "line_total": 81.9
+     }
+    ]
+   }
+  ],
+  "expected_flags": [
+   "TOTAL_MISMATCH"
+  ]
+ },
+ {
+  "file": "doc_0040_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0039",
+    "invoice_date": "2024-10-07",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Cyberdyne Systems",
+    "subtotal": 2242.12,
+    "tax": 0.0,
+    "total": 2242.12,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Toner Cartridge D9",
+      "quantity": 8.0,
+      "unit_price": 145.5,
+      "line_total": 1164.0
+     },
+     {
+      "description": "Printer Paper A27",
+      "quantity": 4.0,
+      "unit_price": 242.68,
+      "line_total": 970.72
+     },
+     {
+      "description": "Safety Gloves F21",
+      "quantity": 3.0,
+      "unit_price": 35.8,
+      "line_total": 107.4
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0041_pdf_scanned.pdf",
+  "format": "pdf_scanned",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0040",
+    "invoice_date": "2024-11-01",
+    "supplier_name": "Acme Supplies Ltd",
+    "customer_name": null,
+    "subtotal": 3367.88,
+    "tax": 336.79,
+    "total": 3704.67,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "USB Cable B60",
+      "quantity": 8.0,
+      "unit_price": 91.79,
+      "line_total": 734.32
+     },
+     {
+      "description": "Safety Gloves C96",
+      "quantity": 6.0,
+      "unit_price": 66.07,
+      "line_total": 396.42
+     },
+     {
+      "description": "LED Panel F74",
+      "quantity": 5.0,
+      "unit_price": 220.91,
+      "line_total": 1104.55
+     },
+     {
+      "description": "LED Panel C26",
+      "quantity": 3.0,
+      "unit_price": 105.78,
+      "line_total": 317.34
+     },
+     {
+      "description": "Consulting Hour D95",
+      "quantity": 5.0,
+      "unit_price": 163.05,
+      "line_total": 815.25
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0042_png.png",
+  "format": "png",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0041",
+    "invoice_date": "2024-06-21",
+    "supplier_name": "Greenfield Foods Ltd",
+    "customer_name": "Cyberdyne Systems",
+    "subtotal": 433.25,
+    "tax": 43.33,
+    "total": 476.58,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Widget B A37",
+      "quantity": 1.0,
+      "unit_price": 224.99,
+      "line_total": 224.99
+     },
+     {
+      "description": "Printer Paper G20",
+      "quantity": 9.0,
+      "unit_price": 23.14,
+      "line_total": 208.26
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0043_pdf_scanned.pdf",
+  "format": "pdf_scanned",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0042",
+    "invoice_date": "2024-01-03",
+    "supplier_name": "Delta Office Mart",
+    "customer_name": null,
+    "subtotal": 1663.34,
+    "tax": 166.33,
+    "total": 1834.67,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Shipping Crate C90",
+      "quantity": 7.0,
+      "unit_price": 237.62,
+      "line_total": 1663.34
+     }
+    ]
+   }
+  ],
+  "expected_flags": [
+   "TOTAL_MISMATCH"
+  ]
+ },
+ {
+  "file": "doc_0044_tiff.tiff",
+  "format": "tiff",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0043",
+    "invoice_date": "2024-10-14",
+    "supplier_name": "Blue Harbor Logistics",
+    "customer_name": "Initech LLC",
+    "subtotal": 851.67,
+    "tax": 85.17,
+    "total": 936.84,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Shipping Crate C83",
+      "quantity": 9.0,
+      "unit_price": 94.63,
+      "line_total": 851.67
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0047_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0044",
+    "invoice_date": "2024-12-28",
+    "supplier_name": "Delta Office Mart",
+    "customer_name": "Cyberdyne Systems",
+    "subtotal": 4854.66,
+    "tax": 728.2,
+    "total": 5582.86,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "LED Panel E37",
+      "quantity": 7.0,
+      "unit_price": 217.05,
+      "line_total": 1519.35
+     },
+     {
+      "description": "Consulting Hour B30",
+      "quantity": 4.0,
+      "unit_price": 122.1,
+      "line_total": 488.4
+     },
+     {
+      "description": "Toner Cartridge D78",
+      "quantity": 9.0,
+      "unit_price": 192.76,
+      "line_total": 1734.84
+     },
+     {
+      "description": "Safety Gloves C76",
+      "quantity": 3.0,
+      "unit_price": 127.38,
+      "line_total": 382.14
+     },
+     {
+      "description": "Shipping Crate A74",
+      "quantity": 3.0,
+      "unit_price": 243.31,
+      "line_total": 729.93
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0045",
+    "invoice_date": "2024-02-04",
+    "supplier_name": "Greenfield Foods Ltd",
+    "customer_name": "Hooli Inc",
+    "subtotal": 1376.34,
+    "tax": 0.0,
+    "total": 1376.34,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Shipping Crate B12",
+      "quantity": 6.0,
+      "unit_price": 229.39,
+      "line_total": 1376.34
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0046",
+    "invoice_date": "2024-03-05",
+    "supplier_name": "Sunrise Electronics",
+    "customer_name": null,
+    "subtotal": 2690.9,
+    "tax": 269.09,
+    "total": 2959.99,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "USB Cable G46",
+      "quantity": 7.0,
+      "unit_price": 202.34,
+      "line_total": 1416.38
+     },
+     {
+      "description": "Toner Cartridge G78",
+      "quantity": 7.0,
+      "unit_price": 101.48,
+      "line_total": 710.36
+     },
+     {
+      "description": "Shipping Crate E3",
+      "quantity": 2.0,
+      "unit_price": 127.73,
+      "line_total": 255.46
+     },
+     {
+      "description": "Consulting Hour F17",
+      "quantity": 7.0,
+      "unit_price": 44.1,
+      "line_total": 308.7
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0048_png.png",
+  "format": "png",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0047",
+    "invoice_date": "2024-05-04",
+    "supplier_name": "Delta Office Mart",
+    "customer_name": "Umbrella Trading",
+    "subtotal": 200.7,
+    "tax": 0.0,
+    "total": 200.7,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Toner Cartridge D60",
+      "quantity": 1.0,
+      "unit_price": 200.7,
+      "line_total": 200.7
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0049_jpg.jpg",
+  "format": "jpg",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0048",
+    "invoice_date": "2024-01-01",
+    "supplier_name": "Blue Harbor Logistics",
+    "customer_name": "Wayne Enterprises",
+    "subtotal": 3199.51,
+    "tax": 479.93,
+    "total": 3679.44,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "USB Cable C68",
+      "quantity": 9.0,
+      "unit_price": 133.52,
+      "line_total": 1201.68
+     },
+     {
+      "description": "Maintenance Plan A45",
+      "quantity": 5.0,
+      "unit_price": 107.31,
+      "line_total": 536.55
+     },
+     {
+      "description": "USB Cable F82",
+      "quantity": 2.0,
+      "unit_price": 117.08,
+      "line_total": 234.16
+     },
+     {
+      "description": "Widget B E24",
+      "quantity": 9.0,
+      "unit_price": 122.18,
+      "line_total": 1099.62
+     },
+     {
+      "description": "Maintenance Plan E72",
+      "quantity": 3.0,
+      "unit_price": 42.5,
+      "line_total": 127.5
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0050_pdf_scanned.pdf",
+  "format": "pdf_scanned",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0049",
+    "invoice_date": "2024-06-10",
+    "supplier_name": "Northwind Traders",
+    "customer_name": null,
+    "subtotal": 2847.67,
+    "tax": 142.38,
+    "total": 2990.05,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "USB Cable B84",
+      "quantity": 5.0,
+      "unit_price": 207.65,
+      "line_total": 1038.25
+     },
+     {
+      "description": "Printer Paper G88",
+      "quantity": 7.0,
+      "unit_price": 130.92,
+      "line_total": 916.44
+     },
+     {
+      "description": "Toner Cartridge G85",
+      "quantity": 8.0,
+      "unit_price": 93.55,
+      "line_total": 748.4
+     },
+     {
+      "description": "Consulting Hour A14",
+      "quantity": 1.0,
+      "unit_price": 144.58,
+      "line_total": 144.58
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0051_xlsx.xlsx",
+  "format": "xlsx",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0050",
+    "invoice_date": "2024-04-14",
+    "supplier_name": "Sunrise Electronics",
+    "customer_name": "Globex Corporation",
+    "subtotal": 3543.64,
+    "tax": 177.18,
+    "total": 3720.82,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Printer Paper F19",
+      "quantity": 8.0,
+      "unit_price": 70.79,
+      "line_total": 566.32
+     },
+     {
+      "description": "Widget B E8",
+      "quantity": 2.0,
+      "unit_price": 72.23,
+      "line_total": 144.46
+     },
+     {
+      "description": "Widget A G47",
+      "quantity": 2.0,
+      "unit_price": 197.48,
+      "line_total": 394.96
+     },
+     {
+      "description": "LED Panel C70",
+      "quantity": 9.0,
+      "unit_price": 231.04,
+      "line_total": 2079.36
+     },
+     {
+      "description": "Consulting Hour F1",
+      "quantity": 7.0,
+      "unit_price": 51.22,
+      "line_total": 358.54
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0052_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0051",
+    "invoice_date": "2024-04-26",
+    "supplier_name": "Acme Supplies Ltd",
+    "customer_name": null,
+    "subtotal": 139.23,
+    "tax": 20.88,
+    "total": 153.11,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Shipping Crate E19",
+      "quantity": 3.0,
+      "unit_price": 46.41,
+      "line_total": 139.23
+     }
+    ]
+   }
+  ],
+  "expected_flags": [
+   "TOTAL_MISMATCH"
+  ]
+ },
+ {
+  "file": "doc_0053_tiff.tiff",
+  "format": "tiff",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0052",
+    "invoice_date": "2024-12-17",
+    "supplier_name": "Pioneer Printing Co",
+    "customer_name": "Stark Industries",
+    "subtotal": 3949.95,
+    "tax": 0.0,
+    "total": 3949.95,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Widget B D75",
+      "quantity": 9.0,
+      "unit_price": 140.25,
+      "line_total": 1262.25
+     },
+     {
+      "description": "Widget A A61",
+      "quantity": 3.0,
+      "unit_price": 139.09,
+      "line_total": 417.27
+     },
+     {
+      "description": "Widget B B90",
+      "quantity": 9.0,
+      "unit_price": 50.95,
+      "line_total": 458.55
+     },
+     {
+      "description": "USB Cable G59",
+      "quantity": 4.0,
+      "unit_price": 15.19,
+      "line_total": 60.76
+     },
+     {
+      "description": "Printer Paper F24",
+      "quantity": 8.0,
+      "unit_price": 218.89,
+      "line_total": 1751.12
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0054_csv.csv",
+  "format": "csv",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0053",
+    "invoice_date": "2024-06-28",
+    "supplier_name": "Acme Supplies Ltd",
+    "customer_name": "Umbrella Trading",
+    "subtotal": 1651.35,
+    "tax": 0.0,
+    "total": 1651.35,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "LED Panel D31",
+      "quantity": 9.0,
+      "unit_price": 42.85,
+      "line_total": 385.65
+     },
+     {
+      "description": "Shipping Crate D68",
+      "quantity": 6.0,
+      "unit_price": 147.24,
+      "line_total": 883.44
+     },
+     {
+      "description": "Consulting Hour B51",
+      "quantity": 2.0,
+      "unit_price": 191.13,
+      "line_total": 382.26
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0055_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0054",
+    "invoice_date": "2024-06-09",
+    "supplier_name": "Kestrel Engineering",
+    "customer_name": "Hooli Inc",
+    "subtotal": 214.16,
+    "tax": 32.12,
+    "total": 246.28,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Toner Cartridge C22",
+      "quantity": 6.0,
+      "unit_price": 32.66,
+      "line_total": 195.96
+     },
+     {
+      "description": "Widget A E1",
+      "quantity": 5.0,
+      "unit_price": 3.64,
+      "line_total": 18.2
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0056_pdf_scanned.pdf",
+  "format": "pdf_scanned",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0055",
+    "invoice_date": "2024-09-01",
+    "supplier_name": "Blue Harbor Logistics",
+    "customer_name": "Wayne Enterprises",
+    "subtotal": 2618.21,
+    "tax": 261.82,
+    "total": 2880.03,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Shipping Crate E31",
+      "quantity": 9.0,
+      "unit_price": 217.55,
+      "line_total": 1957.95
+     },
+     {
+      "description": "Printer Paper F98",
+      "quantity": 6.0,
+      "unit_price": 96.97,
+      "line_total": 581.82
+     },
+     {
+      "description": "Toner Cartridge G28",
+      "quantity": 1.0,
+      "unit_price": 78.44,
+      "line_total": 78.44
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0057_png.png",
+  "format": "png",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0056",
+    "invoice_date": "2024-01-28",
+    "supplier_name": "Sunrise Electronics",
+    "customer_name": "Wonka Confectionery",
+    "subtotal": 3899.48,
+    "tax": 584.92,
+    "total": 4484.4,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Consulting Hour C10",
+      "quantity": 4.0,
+      "unit_price": 166.8,
+      "line_total": 667.2
+     },
+     {
+      "description": "Shipping Crate A62",
+      "quantity": 8.0,
+      "unit_price": 33.11,
+      "line_total": 264.88
+     },
+     {
+      "description": "Consulting Hour D31",
+      "quantity": 4.0,
+      "unit_price": 217.47,
+      "line_total": 869.88
+     },
+     {
+      "description": "Widget B E96",
+      "quantity": 8.0,
+      "unit_price": 48.1,
+      "line_total": 384.8
+     },
+     {
+      "description": "LED Panel D82",
+      "quantity": 8.0,
+      "unit_price": 214.09,
+      "line_total": 1712.72
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0058_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0057",
+    "invoice_date": "2024-01-03",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Wonka Confectionery",
+    "subtotal": 742.38,
+    "tax": 74.24,
+    "total": 821.62,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Widget A F26",
+      "quantity": 4.0,
+      "unit_price": 156.75,
+      "line_total": 627.0
+     },
+     {
+      "description": "Safety Gloves D93",
+      "quantity": 3.0,
+      "unit_price": 38.46,
+      "line_total": 115.38
+     }
+    ]
+   }
+  ],
+  "expected_flags": [
+   "TOTAL_MISMATCH"
+  ]
+ },
+ {
+  "file": "doc_0059_png.png",
+  "format": "png",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0058",
+    "invoice_date": "2024-03-12",
+    "supplier_name": "Blue Harbor Logistics",
+    "customer_name": "Cyberdyne Systems",
+    "subtotal": 916.79,
+    "tax": 45.84,
+    "total": 962.63,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Shipping Crate G87",
+      "quantity": 7.0,
+      "unit_price": 121.81,
+      "line_total": 852.67
+     },
+     {
+      "description": "Safety Gloves B30",
+      "quantity": 2.0,
+      "unit_price": 32.06,
+      "line_total": 64.12
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0062_xlsx.xlsx",
+  "format": "xlsx",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0059",
+    "invoice_date": "2024-02-24",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Globex Corporation",
+    "subtotal": 3772.98,
+    "tax": 0.0,
+    "total": 3772.98,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Widget A G54",
+      "quantity": 5.0,
+      "unit_price": 12.27,
+      "line_total": 61.35
+     },
+     {
+      "description": "LED Panel G13",
+      "quantity": 9.0,
+      "unit_price": 128.68,
+      "line_total": 1158.12
+     },
+     {
+      "description": "Safety Gloves D3",
+      "quantity": 8.0,
+      "unit_price": 35.94,
+      "line_total": 287.52
+     },
+     {
+      "description": "Maintenance Plan D33",
+      "quantity": 9.0,
+      "unit_price": 163.79,
+      "line_total": 1474.11
+     },
+     {
+      "description": "Printer Paper B61",
+      "quantity": 4.0,
+      "unit_price": 197.97,
+      "line_total": 791.88
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0060",
+    "invoice_date": "2024-12-14",
+    "supplier_name": "Pioneer Printing Co",
+    "customer_name": "Stark Industries",
+    "subtotal": 716.02,
+    "tax": 71.6,
+    "total": 780.62,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Toner Cartridge B3",
+      "quantity": 8.0,
+      "unit_price": 22.73,
+      "line_total": 181.84
+     },
+     {
+      "description": "Widget A B70",
+      "quantity": 1.0,
+      "unit_price": 211.58,
+      "line_total": 211.58
+     },
+     {
+      "description": "Shipping Crate C83",
+      "quantity": 5.0,
+      "unit_price": 64.52,
+      "line_total": 322.6
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0061",
+    "invoice_date": "2024-04-17",
+    "supplier_name": "Delta Office Mart",
+    "customer_name": "Hooli Inc",
+    "subtotal": 1041.8,
+    "tax": 104.18,
+    "total": 1145.98,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Widget B A35",
+      "quantity": 5.0,
+      "unit_price": 208.36,
+      "line_total": 1041.8
+     }
+    ]
+   }
+  ],
+  "expected_flags": [
+   "TOTAL_MISMATCH"
+  ]
+ },
+ {
+  "file": "doc_0063_jpg.jpg",
+  "format": "jpg",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0062",
+    "invoice_date": "2024-03-11",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Cyberdyne Systems",
+    "subtotal": 2533.25,
+    "tax": 126.66,
+    "total": 2659.91,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "USB Cable C26",
+      "quantity": 8.0,
+      "unit_price": 149.44,
+      "line_total": 1195.52
+     },
+     {
+      "description": "Safety Gloves G74",
+      "quantity": 7.0,
+      "unit_price": 186.01,
+      "line_total": 1302.07
+     },
+     {
+      "description": "Shipping Crate F1",
+      "quantity": 1.0,
+      "unit_price": 35.66,
+      "line_total": 35.66
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0064_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0063",
+    "invoice_date": "2024-01-17",
+    "supplier_name": "Kestrel Engineering",
+    "customer_name": "Umbrella Trading",
+    "subtotal": 1758.1,
+    "tax": 0.0,
+    "total": 1758.1,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Toner Cartridge E27",
+      "quantity": 4.0,
+      "unit_price": 203.65,
+      "line_total": 814.6
+     },
+     {
+      "description": "Safety Gloves B85",
+      "quantity": 3.0,
+      "unit_price": 20.62,
+      "line_total": 61.86
+     },
+     {
+      "description": "USB Cable G17",
+      "quantity": 9.0,
+      "unit_price": 97.96,
+      "line_total": 881.64
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0067_csv.csv",
+  "format": "csv",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0064",
+    "invoice_date": "2024-05-03",
+    "supplier_name": "Kestrel Engineering",
+    "customer_name": "Wonka Confectionery",
+    "subtotal": 1840.32,
+    "tax": 0.0,
+    "total": 1840.32,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Printer Paper E44",
+      "quantity": 8.0,
+      "unit_price": 230.04,
+      "line_total": 1840.32
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0065",
+    "invoice_date": "2024-08-26",
+    "supplier_name": "Greenfield Foods Ltd",
+    "customer_name": "Wonka Confectionery",
+    "subtotal": 1776.14,
+    "tax": 177.61,
+    "total": 1953.75,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Shipping Crate F88",
+      "quantity": 1.0,
+      "unit_price": 166.94,
+      "line_total": 166.94
+     },
+     {
+      "description": "Widget A F60",
+      "quantity": 8.0,
+      "unit_price": 201.15,
+      "line_total": 1609.2
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0066",
+    "invoice_date": "2024-01-06",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Wonka Confectionery",
+    "subtotal": 2331.5,
+    "tax": 116.58,
+    "total": 2453.08,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Shipping Crate G95",
+      "quantity": 2.0,
+      "unit_price": 215.5,
+      "line_total": 431.0
+     },
+     {
+      "description": "Toner Cartridge G18",
+      "quantity": 1.0,
+      "unit_price": 237.61,
+      "line_total": 237.61
+     },
+     {
+      "description": "Widget B D89",
+      "quantity": 8.0,
+      "unit_price": 177.33,
+      "line_total": 1418.64
+     },
+     {
+      "description": "Widget B A74",
+      "quantity": 5.0,
+      "unit_price": 48.85,
+      "line_total": 244.25
+     }
+    ]
+   }
+  ],
+  "expected_flags": [
+   "TOTAL_MISMATCH"
+  ]
+ },
+ {
+  "file": "doc_0068_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0067",
+    "invoice_date": "2024-12-18",
+    "supplier_name": "Blue Harbor Logistics",
+    "customer_name": null,
+    "subtotal": 1768.92,
+    "tax": 176.89,
+    "total": 1945.81,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Widget A E36",
+      "quantity": 3.0,
+      "unit_price": 18.83,
+      "line_total": 56.49
+     },
+     {
+      "description": "Widget B C48",
+      "quantity": 5.0,
+      "unit_price": 194.07,
+      "line_total": 970.35
+     },
+     {
+      "description": "Safety Gloves G15",
+      "quantity": 6.0,
+      "unit_price": 123.68,
+      "line_total": 742.08
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0069_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0068",
+    "invoice_date": "2024-05-26",
+    "supplier_name": "Sunrise Electronics",
+    "customer_name": "Hooli Inc",
+    "subtotal": 385.44,
+    "tax": 19.27,
+    "total": 404.71,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Shipping Crate E15",
+      "quantity": 2.0,
+      "unit_price": 61.18,
+      "line_total": 122.36
+     },
+     {
+      "description": "LED Panel G71",
+      "quantity": 2.0,
+      "unit_price": 131.54,
+      "line_total": 263.08
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0070_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0069",
+    "invoice_date": "2024-12-11",
+    "supplier_name": "Kestrel Engineering",
+    "customer_name": "Cyberdyne Systems",
+    "subtotal": 1929.91,
+    "tax": 289.49,
+    "total": 2219.4,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Maintenance Plan C16",
+      "quantity": 9.0,
+      "unit_price": 186.66,
+      "line_total": 1679.94
+     },
+     {
+      "description": "Maintenance Plan E44",
+      "quantity": 3.0,
+      "unit_price": 25.85,
+      "line_total": 77.55
+     },
+     {
+      "description": "Widget B E95",
+      "quantity": 1.0,
+      "unit_price": 172.42,
+      "line_total": 172.42
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0071_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0070",
+    "invoice_date": "2024-01-12",
+    "supplier_name": "Blue Harbor Logistics",
+    "customer_name": "Initech LLC",
+    "subtotal": 3865.57,
+    "tax": 193.28,
+    "total": 4051.85,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Maintenance Plan B84",
+      "quantity": 7.0,
+      "unit_price": 65.18,
+      "line_total": 456.26
+     },
+     {
+      "description": "Safety Gloves F85",
+      "quantity": 8.0,
+      "unit_price": 208.52,
+      "line_total": 1668.16
+     },
+     {
+      "description": "Shipping Crate B84",
+      "quantity": 9.0,
+      "unit_price": 40.96,
+      "line_total": 368.64
+     },
+     {
+      "description": "Widget A A77",
+      "quantity": 7.0,
+      "unit_price": 158.45,
+      "line_total": 1109.15
+     },
+     {
+      "description": "Widget B D78",
+      "quantity": 2.0,
+      "unit_price": 131.68,
+      "line_total": 263.36
+     }
+    ]
+   }
+  ],
+  "expected_flags": [
+   "TOTAL_MISMATCH"
+  ]
+ },
+ {
+  "file": "doc_0072_tiff.tiff",
+  "format": "tiff",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0071",
+    "invoice_date": "2024-09-27",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Hooli Inc",
+    "subtotal": 1238.71,
+    "tax": 61.94,
+    "total": 1300.65,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Widget A C22",
+      "quantity": 7.0,
+      "unit_price": 45.98,
+      "line_total": 321.86
+     },
+     {
+      "description": "LED Panel D77",
+      "quantity": 5.0,
+      "unit_price": 183.37,
+      "line_total": 916.85
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0073_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0072",
+    "invoice_date": "2024-07-08",
+    "supplier_name": "Pioneer Printing Co",
+    "customer_name": "Cyberdyne Systems",
+    "subtotal": 3477.49,
+    "tax": 347.75,
+    "total": 3825.24,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Widget B A68",
+      "quantity": 6.0,
+      "unit_price": 242.31,
+      "line_total": 1453.86
+     },
+     {
+      "description": "Consulting Hour G10",
+      "quantity": 7.0,
+      "unit_price": 48.06,
+      "line_total": 336.42
+     },
+     {
+      "description": "Widget A F69",
+      "quantity": 8.0,
+      "unit_price": 106.71,
+      "line_total": 853.68
+     },
+     {
+      "description": "USB Cable E40",
+      "quantity": 9.0,
+      "unit_price": 61.9,
+      "line_total": 557.1
+     },
+     {
+      "description": "Widget B A35",
+      "quantity": 7.0,
+      "unit_price": 39.49,
+      "line_total": 276.43
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0074_pdf_digital.pdf",
+  "format": "pdf_digital",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0073",
+    "invoice_date": "2024-05-01",
+    "supplier_name": "Kestrel Engineering",
+    "customer_name": "Wonka Confectionery",
+    "subtotal": 1279.8,
+    "tax": 63.99,
+    "total": 1343.79,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Printer Paper B45",
+      "quantity": 4.0,
+      "unit_price": 187.29,
+      "line_total": 749.16
+     },
+     {
+      "description": "USB Cable C28",
+      "quantity": 6.0,
+      "unit_price": 88.44,
+      "line_total": 530.64
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "doc_0075_jpg.jpg",
+  "format": "jpg",
+  "expect": "success",
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0074",
+    "invoice_date": "2024-08-15",
+    "supplier_name": "Delta Office Mart",
+    "customer_name": "Initech LLC",
+    "subtotal": 4013.54,
+    "tax": 602.03,
+    "total": 4615.57,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Printer Paper D23",
+      "quantity": 9.0,
+      "unit_price": 227.91,
+      "line_total": 2051.19
+     },
+     {
+      "description": "Widget B E23",
+      "quantity": 6.0,
+      "unit_price": 116.15,
+      "line_total": 696.9
+     },
+     {
+      "description": "Consulting Hour G40",
+      "quantity": 3.0,
+      "unit_price": 115.63,
+      "line_total": 346.89
+     },
+     {
+      "description": "USB Cable B15",
+      "quantity": 2.0,
+      "unit_price": 118.13,
+      "line_total": 236.26
+     },
+     {
+      "description": "Widget B G58",
+      "quantity": 5.0,
+      "unit_price": 136.46,
+      "line_total": 682.3
+     }
+    ]
+   }
+  ],
+  "expected_flags": []
+ },
+ {
+  "file": "corrupt_garbage.pdf",
+  "format": "corrupt",
+  "expect": "failure",
+  "invoices": [],
+  "expected_flags": []
+ },
+ {
+  "file": "corrupt_truncated.pdf",
+  "format": "corrupt",
+  "expect": "failure",
+  "invoices": [],
+  "expected_flags": []
+ },
+ {
+  "file": "corrupt_image.png",
+  "format": "corrupt",
+  "expect": "failure",
+  "invoices": [],
+  "expected_flags": []
+ },
+ {
+  "file": "empty.csv",
+  "format": "corrupt",
+  "expect": "failure",
+  "invoices": [],
+  "expected_flags": []
+ }
+]
